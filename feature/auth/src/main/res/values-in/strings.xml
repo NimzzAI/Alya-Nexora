@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_title">Masuk ke Alya Nexora</string>
+    <string name="auth_phone_label">Email</string>
+    <string name="auth_phone_hint">nama@contoh.com</string>
+    <string name="auth_error_phone_required">Masukkan alamat email yang valid</string>
+    <string name="auth_google_login">Lanjutkan dengan Google</string>
+</resources>

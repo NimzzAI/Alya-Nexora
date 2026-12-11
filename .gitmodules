@@ -1,0 +1,6 @@
+[submodule "tlottie"]
+	path = vendor/tlottie
+	url = https://github.com/dkaraush/tlottie.git
+[submodule "mono-rs"]
+	path = vendor/mono-rs
+	url = https://github.com/monogram-android/mono-rs.git

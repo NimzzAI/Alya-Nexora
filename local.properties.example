@@ -1,0 +1,11 @@
+sdk.dir=C\\:\\Users\\YOU\\AppData\\Local\\Android\\Sdk
+
+API_BASE_URL=http://10.0.2.2:8080
+GOOGLE_WEB_CLIENT_ID=
+
+# Optional. Without these, assembleRelease signs with the debug keystore.
+# Pass -Punsigned=true to skip signing the release APK.
+# RELEASE_STORE_FILE=release.keystore
+# RELEASE_STORE_PASSWORD=
+# RELEASE_KEY_ALIAS=
+# RELEASE_KEY_PASSWORD=
